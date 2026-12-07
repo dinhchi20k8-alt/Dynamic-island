@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Dynamic Island</string>
+    <string name="notif_service_label">Dynamic Island Notifications &amp; Media</string>
+    <string name="accessibility_service_desc">Hiển thị Dynamic Island nổi trên thanh trạng thái để điều khiển nhạc, thông báo, cuộc gọi và trạng thái hệ thống.</string>
+</resources>

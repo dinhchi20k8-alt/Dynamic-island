@@ -1,0 +1,200 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingBottom="32dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:text="Dynamic Island"
+            android:textColor="#FFFFFF"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Trải nghiệm đầy đủ tính năng Dynamic Island iOS trên Android"
+            android:textColor="#8E8E93"
+            android:textSize="14sp" />
+
+        <!-- Section 1: Permissions -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="#1C1C1E"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1. Cấp quyền hoạt động"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnPermAccessibility"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="#0A84FF"
+                android:text="Bật hiển thị Dynamic Island (Accessibility)"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/btnPermNotification"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="#2C2C2E"
+                android:text="Cấp quyền Thông báo &amp; Điều khiển Nhạc"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/btnPermRuntime"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="#2C2C2E"
+                android:text="Cấp quyền Bluetooth &amp; Cuộc gọi"
+                android:textColor="#FFFFFF" />
+        </LinearLayout>
+
+        <!-- Section 2: Camera Cutout Calibration -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="#1C1C1E"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2. Căn chỉnh khớp nốt ruồi Camera"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvOffsetX"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:text="Vị trí ngang (X): 0 px"
+                android:textColor="#AEAEB2" />
+
+            <SeekBar
+                android:id="@+id/seekOffsetX"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="600"
+                android:progress="300" />
+
+            <TextView
+                android:id="@+id/tvOffsetY"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Vị trí dọc (Y): 12 px"
+                android:textColor="#AEAEB2" />
+
+            <SeekBar
+                android:id="@+id/seekOffsetY"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="150"
+                android:progress="12" />
+
+            <TextView
+                android:id="@+id/tvPillWidth"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Độ rộng viên thuốc: 126 dp"
+                android:textColor="#AEAEB2" />
+
+            <SeekBar
+                android:id="@+id/seekPillWidth"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="220"
+                android:progress="126" />
+
+            <TextView
+                android:id="@+id/tvPillHeight"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Độ cao viên thuốc: 34 dp"
+                android:textColor="#AEAEB2" />
+
+            <SeekBar
+                android:id="@+id/seekPillHeight"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:max="60"
+                android:progress="34" />
+        </LinearLayout>
+
+        <!-- Section 3: Test Live Activities -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:background="#1C1C1E"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="3. Test thử các tính năng Dynamic Island"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnTestNotif"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="#30D158"
+                android:text="Test Thông báo tin nhắn"
+                android:textColor="#000000" />
+
+            <Button
+                android:id="@+id/btnTestCharging"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="#2C2C2E"
+                android:text="Test Hiệu ứng Sạc pin"
+                android:textColor="#FFFFFF" />
+
+            <Button
+                android:id="@+id/btnTestTimer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="#FF9F0A"
+                android:text="Test Hẹn giờ 30s (Tách đôi Split Island)"
+                android:textColor="#000000" />
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
